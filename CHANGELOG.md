@@ -1,3 +1,9 @@
+## [2.0.32](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.31...2.0.32) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([b57489f](https://github.com/salesforcecli/plugin-marketplace/commit/b57489f0328203f4d9884e72b13b76ecef29ade3))
+
 ## [2.0.31](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.30...2.0.31) (2026-12-02)
 
 ### Bug Fixes
