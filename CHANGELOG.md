@@ -1,3 +1,9 @@
+## [2.0.31](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.30...2.0.31) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.21.0 to 8.23.1 ([db8b141](https://github.com/salesforcecli/plugin-marketplace/commit/db8b141ef0110d29be00e4a390aa41bebc0cefbb))
+
 ## [2.0.30](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.29...2.0.30) (2026-12-01)
 
 ### Bug Fixes
