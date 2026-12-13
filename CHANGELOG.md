@@ -1,3 +1,9 @@
+## [2.0.36](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.35...2.0.36) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([430cf49](https://github.com/salesforcecli/plugin-marketplace/commit/430cf497a27fb5a2cab6560b8337f90c55f990d0))
+
 ## [2.0.35](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.34...2.0.35) (2026-12-13)
 
 ### Bug Fixes
