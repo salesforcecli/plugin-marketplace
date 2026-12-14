@@ -1,3 +1,9 @@
+## [2.0.37](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.36...2.0.37) (2026-12-14)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/sf-plugins-core from 13.0.9 to 13.0.14 ([9c204e7](https://github.com/salesforcecli/plugin-marketplace/commit/9c204e77d5c3097ab0b296f15c1e6146af0377e4))
+
 ## [2.0.36](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.35...2.0.36) (2026-12-13)
 
 ### Bug Fixes
