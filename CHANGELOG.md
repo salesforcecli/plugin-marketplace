@@ -1,3 +1,9 @@
+## [2.0.38](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.37...2.0.38) (2026-12-16)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([e1daebb](https://github.com/salesforcecli/plugin-marketplace/commit/e1daebb742a603415e7d48b6010b7619a7e8d505))
+
 ## [2.0.37](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.36...2.0.37) (2026-12-14)
 
 ### Bug Fixes
