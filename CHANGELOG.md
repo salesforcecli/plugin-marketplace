@@ -1,3 +1,9 @@
+## [2.0.39](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.38...2.0.39) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.6.6 to 9.8.3 ([01caedc](https://github.com/salesforcecli/plugin-marketplace/commit/01caedcafb747f75bc053c76343cee23fd482002))
+
 ## [2.0.38](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.37...2.0.38) (2026-12-16)
 
 ### Bug Fixes
