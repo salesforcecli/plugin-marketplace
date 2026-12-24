@@ -1,3 +1,9 @@
+## [2.0.40](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.39...2.0.40) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.2.0 to 4.3.0 ([e7f68c6](https://github.com/salesforcecli/plugin-marketplace/commit/e7f68c60b2d603f88d48ef1e0770e9bfcc991d2b))
+
 ## [2.0.39](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.38...2.0.39) (2026-12-20)
 
 ### Bug Fixes

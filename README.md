@@ -70,6 +70,6 @@ EXAMPLES
   $ sf plugins discover
 ```
 
-_See code: [src/commands/plugins/discover.ts](https://github.com/salesforcecli/plugin-marketplace/blob/2.0.39/src/commands/plugins/discover.ts)_
+_See code: [src/commands/plugins/discover.ts](https://github.com/salesforcecli/plugin-marketplace/blob/2.0.40/src/commands/plugins/discover.ts)_
 
 <!-- commandsstop -->
