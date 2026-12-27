@@ -1285,7 +1285,7 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@oclif/core@^5.0.0", "@oclif/core@^5.1.17", "@oclif/core@^5.1.18":
+"@oclif/core@^5.0.0", "@oclif/core@^5.1.18":
   version "5.1.20"
   resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.20.tgz#d12c1cfa50224e4d22561251207dd4f5b00b56f6"
   integrity sha512-rNDBHedPqEQv4ywaj9lCOURroG+VN7gduvVpXNADECYPpXMkYPSj23wF7WN2Fto8mbrAXm0s//hYbIMI3so7tg==
@@ -1521,15 +1521,15 @@
   dependencies:
     "@salesforce/ts-types" "^3.2.4"
 
-"@salesforce/plugin-command-reference@^3.1.171":
-  version "3.1.171"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.171.tgz#4621a138f510265e90a88b08395b8a4d8058db51"
-  integrity sha512-FYgv/M4iNikl8+FsDC1Fikoz3oA+6Jc9JaTKJF6FoyYjB1/XQP5AuBRjRMlZyVIoJ0ZZXsD+VMqIdhUfb97FLQ==
+"@salesforce/plugin-command-reference@^3.1.173":
+  version "3.1.173"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.173.tgz#8fbd8f497b76cb9eb7bc787f1b0eb26b142f271c"
+  integrity sha512-aLAnBifTRORWSQnkI8N7y2ds4M6SHrFpdoGh69/t4/9bsf3LYOUUmWRCxw8ikld8H4ZwY+W/GQgU2XixBKUvhA==
   dependencies:
-    "@oclif/core" "^5.1.17"
+    "@oclif/core" "^5.1.18"
     "@salesforce/core" "^9.6.6"
     "@salesforce/kit" "^4.0.12"
-    "@salesforce/sf-plugins-core" "^13.0.9"
+    "@salesforce/sf-plugins-core" "^13.0.15"
     "@salesforce/ts-types" "^3.2.2"
     chalk "^5.6.2"
     debug "^4.4.3"
@@ -1540,10 +1540,10 @@
   resolved "https://registry.yarnpkg.com/@salesforce/prettier-config/-/prettier-config-0.0.4.tgz#fc84ea1585b2eb4bf156514911bac17b7f7e434c"
   integrity sha512-GBjR7f/jv7rcSrTvNgbkWvOykXg/PZqL7TztylKwaogWdrCbypJE8qEfBy9nILkICrwmDbQApOC8TqoO3bQKSw==
 
-"@salesforce/sf-plugins-core@^13.0.14", "@salesforce/sf-plugins-core@^13.0.9":
-  version "13.0.14"
-  resolved "https://registry.yarnpkg.com/@salesforce/sf-plugins-core/-/sf-plugins-core-13.0.14.tgz#86aa66feecce44de480007ad2a4a886ef7ee1b94"
-  integrity sha512-6bGK1kYOsBFJJhQQiQ8Nv0myEieP2qcmLlKj38alU5QIyYikD1nuao0sTuas4YkcB9DbJI3QaS61zgteOZkk0Q==
+"@salesforce/sf-plugins-core@^13.0.14", "@salesforce/sf-plugins-core@^13.0.15":
+  version "13.0.15"
+  resolved "https://registry.yarnpkg.com/@salesforce/sf-plugins-core/-/sf-plugins-core-13.0.15.tgz#5ce75ecb38a62c577ebf05b220d553cec5f75033"
+  integrity sha512-C8v/SIJE9/VYefdR2SwCGGAFDuO3NxyLhra4KIeOoX3tBZZwf1mzIvZhVYilsgmSRj1iGmoJfr/RBComfZkjlw==
   dependencies:
     "@inquirer/confirm" "^6.1.1"
     "@inquirer/password" "^5.1.1"
