@@ -1,3 +1,9 @@
+## [2.0.42](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.41...2.0.42) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([dbcdc72](https://github.com/salesforcecli/plugin-marketplace/commit/dbcdc722fa0797af9bc2f330ab6f87e5d92152c9))
+
 ## [2.0.41](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.40...2.0.41) (2027-01-01)
 
 ### Bug Fixes
