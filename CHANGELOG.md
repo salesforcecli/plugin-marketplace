@@ -1,3 +1,9 @@
+## [2.0.41](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.40...2.0.41) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 ([1c84418](https://github.com/salesforcecli/plugin-marketplace/commit/1c844186beb43a8f1fad530cc15e1fce896ff098))
+
 ## [2.0.40](https://github.com/salesforcecli/plugin-marketplace/compare/2.0.39...2.0.40) (2026-12-24)
 
 ### Bug Fixes
